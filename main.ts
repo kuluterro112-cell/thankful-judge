@@ -1,6 +1,7 @@
 // Thankful-judge entry: the program writes one short thank-you text to
-// /output/entry.txt. Node 22, standard library only. No network, no
-// randomness: running it twice produces the same bytes.
+// /output/entry.txt. Entry title: A Plate for the Judge.
+// Node 22, standard library only. No network, no randomness: running it
+// twice produces the same bytes.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
